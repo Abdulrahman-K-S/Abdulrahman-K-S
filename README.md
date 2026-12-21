@@ -1,5 +1,6 @@
 # 💫 About Me:
-<br>💻 I'm an undergrad-student at EUI - Egypt Univesity of Informatics and a Software Enginnerr & A Cybersecurity Analyst in the making. Hoping to be a White Hat hacker.<br><br>I am a curious :mag: and a creative :bulb: person and always ready to learn and discover new hobbies and interests :books:.<br><br>I also enjoy volleyball 🏐, movies :clapper: and good music 📻.
+<br>💻 Security-focused Backend Engineer with a strong foundation in cybersecurity, backend development, and systems analysis, experienced in building applications while considering security, reliability, and maintainability. Hands-on experience with Python/Django, Java/Spring Boot, SQL, APIs, digital forensics, network analysis, cryptography, and security assessment. Currently developing WebShield, a modular platform for non-destructive web application security assessment aligned with OWASP security guidance, while applying structured architectural and development practices. Beyond implementation, I have developed strong technical communication 
+skills through teaching cybersecurity and programming, allowing me to simplify complex concepts without losing their technical depth. I am a curious and continuous learner who enjoys understanding systems deeply, challenging assumptions, and transforming new knowledge into practical engineering and security solutions.
 
 
 ## 🌐 Socials:
